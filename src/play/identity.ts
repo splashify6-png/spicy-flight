@@ -1,0 +1,10 @@
+export const GAME_NAME = "Spicy Flight";
+export const TAGLINE = "Pilot the fieldwork drone through the glowing survey tunnel.";
+export const PLACE = "Geology fieldwork · Survey cave";
+export const HOW = ["Hold Space, Up, or a finger on the screen to climb. Let go to sink.","Slip through the rock gates. Passing close to the rock earns a close-shave bonus.","Collect crystals in a row for bigger points. Each scrape costs one of three hull points."];
+export const SUBJECT = "Fieldwork drone";
+export const SUBJECT_LABEL = "Survey craft";
+export const GAME_ID: string = "cave-flyer";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
